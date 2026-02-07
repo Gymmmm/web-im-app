@@ -38,7 +38,7 @@
     "vite": "^2.4.4",
     "vue-cli-plugin-style-resources-loader": "~0.1.5",
     "vue-loader": "^15.9.8",
-    "webpack": "^5.49.0",
+    "webpack": "^5.104.1",
     "webpack-cli": "^4.7.2",
     "webpack-dev-server": "^3.0.0"
   }
